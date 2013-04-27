@@ -5,3 +5,5 @@ Welcome to the launch.py wiki!
 [Launching a class instance](https://github.com/mushkevych/launch.py/wiki/launcher.class)
 
 [Logger](https://github.com/mushkevych/launch.py/wiki/logger)
+
+[Configuration Management](https://github.com/mushkevych/launch.py/wiki/settings.py)
