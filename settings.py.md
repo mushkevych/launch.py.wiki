@@ -2,7 +2,9 @@ launch.py is using Django-like settings.py tool. It works like this:
 
 * Define basic set of settings in settings.py file. For instance, let's define PID (process id) directory:  
 
-**settings.py**
+**settings.py**  
+
+
     settings = dict(
     ...
         pid_directory='/mnt/log/synergy-data/',
@@ -11,7 +13,9 @@ launch.py is using Django-like settings.py tool. It works like this:
 
 * Set/override environment specific variable in setting_%ENV%.py file, where %ENV% stands for environment. For instance, let's assume that in QA Environment our pid directory shall point to /var/log:  
 
-**settings_qa.py**
+**settings_qa.py**  
+
+
     settings = dict(
     ...
         pid_directory='/var/log/synergy-data/',
