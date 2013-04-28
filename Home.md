@@ -7,3 +7,5 @@ Welcome to the launch.py wiki!
 [Logger](https://github.com/mushkevych/launch.py/wiki/logger)
 
 [Configuration Management](https://github.com/mushkevych/launch.py/wiki/settings.py)
+
+[PyLint Integtation](https://github.com/mushkevych/launch.py/wiki/PyLint-integration)
