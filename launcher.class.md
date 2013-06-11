@@ -1,15 +1,14 @@
-To enable starting and running your application from withing the launch.py follow these simple rules:
+Use-Case A: Daemonizing class instance:  
 
-Use-Case A: Daemonizing class instance:
+To enable starting and running your application from withing the launch.py follow these simple rules:  
 Step 1: Drop your class to workers/ folder. Make sure it is:  
 
-a. If this is a class, it should either:
+a. If this is a class, it should either:  
 * be derived from **workers.abstract_worker.AbstractWorker** or **system.synergy_process.SynergyProcess**  
-* or override **__init__(self, process_name)** method
+* or override **__init__(self, process_name)** method  
+b. starter method should have signature **name_of_the_starter_method(self, \*args)**  
 
-b. starter method should have signature **name_of_the_starter_method(self, \*args)**
-
-Step 2: Register your application in system.process_context.ProcessContext:
+Step 2: Register your application in system.process_context.ProcessContext:  
 
     'your_worker_name': _create_context_entry(  
         process_name='your_worker_name',        # name of the application
