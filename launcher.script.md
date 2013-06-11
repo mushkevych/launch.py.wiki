@@ -1,4 +1,4 @@
-Use-Case B: Daemonizing script:  
+Use-Case **Daemonizing script**  
 
 To enable starting and running your application from withing the launch.py follow these simple rules:  
 Step 1: Drop your script to workers/ folder. Make sure its starter function have signature **name_of_the_starter_function(\*args)**
