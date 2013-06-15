@@ -9,7 +9,6 @@ Step 2: Register your application in system.process_context.ProcessContext:
         process_name='your_script_app_name',    # name of the application
         classname='workers.YOUR_SCRIPT.name_of_the_starter_function',   # full module name + 'main' function name
         token='your_token',                     # this is used for logging  
-        time_qualifier=QUALIFIER_REAL_TIME,     # just use this for now  
-        exchange=EXCHANGE_UTILS),               # just use this for now  
+        time_qualifier=QUALIFIER_REAL_TIME),    # just use this for now  
 
 Step 3. Start your application as specified in README **usage** section
