@@ -32,4 +32,4 @@ https://wiki.jenkins-ci.org/display/JENKINS/Violations
 
 - **Add post-build action** -> **Report Violations**  
 a. put \*\*/violations.log against **pylint**  
-b. put \*\*/*.py against **Source Path Pattern**  
+b. put \*\*/\*.py against **Source Path Pattern**  
