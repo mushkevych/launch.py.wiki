@@ -8,8 +8,8 @@ https://wiki.jenkins-ci.org/display/JENKINS/xUnit+Plugin
 
 - In Execute shell place following into the Command area:  
     
-    python launch.py -i
-    python launch.py x -o ./xunit_results
+    python launch.py -i  
+    python launch.py x -o ./xunit_results  
 
 - Add post-build action **Publish xUnit test result report**  
 
