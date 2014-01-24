@@ -2,6 +2,7 @@ Instructions:
 
 - Assumptions:  
 a. sudo apt-get install python-dev python-setuptools  
+b. log folder for the log files exist (for instance /mnt/log/synergy-data)  
 
 - Install XUnit plugin  
 https://wiki.jenkins-ci.org/display/JENKINS/xUnit+Plugin  
