@@ -8,5 +8,5 @@ launch.py comes equipped with PyLint - a Python code analysis tool. Its configur
 PyLint is called by `launch.py -z` command.  
 You can specify an output file with *--outfile* parameter:
 
-    launch.py -z --outfile result.xml 
+    launch.py -z --outfile result.log 
 
