@@ -9,7 +9,7 @@ b. log folder for the log files exist (for instance /mnt/log/synergy-data)
 - Install XUnit plugin into Jenkins:  
 https://wiki.jenkins-ci.org/display/JENKINS/xUnit+Plugin  
 
-- In **Execute shell** area following commands into the Command area:  
+- Place following commands in **Execute shell** -> **Command area**:  
     
     python launch.py -i  
     python launch.py -x -o ./xunit_results  
@@ -26,7 +26,7 @@ https://wiki.jenkins-ci.org/display/JENKINS/xUnit+Plugin
 - Install Violations plugin into Jenkins:  
 https://wiki.jenkins-ci.org/display/JENKINS/Violations  
 
-- In **Execute shell** area add following command:  
+- In **Execute shell** area _add_ following command:  
     
     python launch.py -z -o ./violations.log
 
