@@ -8,7 +8,7 @@ Welcome to the launch.py wiki!
 
 [Configuration Management](https://github.com/mushkevych/launch.py/wiki/settings.py)
 
-[PyLint Integtation](https://github.com/mushkevych/launch.py/wiki/PyLint-integration)
+[PyLint Integration](https://github.com/mushkevych/launch.py/wiki/PyLint-integration)
 
 [UnitTest Integration](https://github.com/mushkevych/launch.py/wiki/UnitTest-Integration)
 
