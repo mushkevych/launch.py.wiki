@@ -5,8 +5,8 @@ launch.py comes equipped with PyLint - a Python code analysis tool. Its configur
         'workers',
         ]
 
-PyLint is called by `launch.py -z` command.  
-You can specify an output file with *--outfile* parameter:
+PyLint is called by `launch.py test -p` command.  
+You can specify an output file with *-o* parameter:
 
-    launch.py -z --outfile result.log 
+    launch.py test -p -o result.log 
 
