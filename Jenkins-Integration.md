@@ -11,8 +11,8 @@ https://wiki.jenkins-ci.org/display/JENKINS/xUnit+Plugin
 
 - Place following commands in **Execute shell** -> **Command area**:  
     
-    python launch.py -i  
-    python launch.py -x -o ./xunit_results  
+    python launch.py install  
+    python launch.py test -x -o ./xunit_results  
 
 - **Add post-build action** -> **Publish xUnit test result report**  
 
@@ -28,7 +28,7 @@ https://wiki.jenkins-ci.org/display/JENKINS/Violations
 
 - In **Execute shell** area _add_ following command:  
     
-    python launch.py -z -o ./violations.log
+    python launch.py test -p -o ./violations.log
 
 - **Add post-build action** -> **Report Violations**  
 a. put \*\*/violations.log against **pylint**  
