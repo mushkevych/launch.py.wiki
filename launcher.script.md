@@ -8,6 +8,6 @@ Step 2: Register your application in system.process_context.ProcessContext:
     'your_script_app_name': _create_context_entry(  
         process_name='your_script_app_name',    # name of the application
         classname='workers.YOUR_SCRIPT.name_of_the_starter_function',   # full module name + 'main' function name
-        token='one-word-name-of-your-app'),     # is used for logging and naming .log and .pid files  
+        token='one-word-name-of-your-app'),     # log tag, and .log and .pid files naming  
 
 Step 3. Start your application as specified in README **usage** section
