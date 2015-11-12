@@ -13,7 +13,6 @@ Step 2: Register your application in system.process_context.ProcessContext:
     'your_worker_name': _create_context_entry(  
         process_name='your_worker_name',        # name of the application
         classname='workers.your_worker_module.your_worker_class_name.name_of_the_starter_method',   # fully specified class name
-        token='your_token',                     # this is used for logging  
-        time_qualifier=QUALIFIER_REAL_TIME),    # just use this for now  
+        token='one-word-name-of-your-app'),     # log tag, and .log and .pid files naming  
 
 Step 3. Start your application as specified in README **usage** section
