@@ -7,7 +7,7 @@
 
     settings = dict(
     ...
-        pid_directory='/mnt/log/synergy-data/',
+        pid_directory='/mnt/log/launchpy/',
     ...
     )
 
@@ -18,7 +18,7 @@
 
     settings = dict(
     ...
-        pid_directory='/var/log/synergy-data/',
+        pid_directory='/var/log/launchpy/',
     ...
     )
 
