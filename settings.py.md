@@ -1,6 +1,6 @@
-launch.py is using Django-like settings.py tool. It works like this:
+`launch.py` is using Django-like `settings.py` tool. It works like this:
 
-* Define basic set of settings in settings.py file. For instance, let's define PID (process id) directory:  
+* Define basic set of settings in `settings.py` file. For instance, let's define PID (process id) directory:  
 
 **settings.py**  
 
@@ -11,7 +11,7 @@ launch.py is using Django-like settings.py tool. It works like this:
     ...
     )
 
-* Set/override environment specific variable in setting_%ENV%.py file, where %ENV% stands for environment. For instance, let's assume that in QA Environment our pid directory shall point to /var/log:  
+* Set/override environment specific variable in `setting_%ENVIRONMENT%.py` file, where `%ENVIRONMENT%` stands for environment such as **`dev`** or **`qa`** etc. For instance, let's assume that in QA Environment our pid directory should point to /var/log:  
 
 **settings_qa.py**  
 
@@ -22,4 +22,6 @@ launch.py is using Django-like settings.py tool. It works like this:
     ...
     )
 
-* Define the environment on deployment time. For instance by calling command `sed 's/%ENVIRONMENT%/qa/g' settings.py > settings.py` in your Jenkins script:
+* Define the environment during deployment. For instance by calling following command in your Jenkins script:
+
+    `sed 's/%ENVIRONMENT%/qa/g' settings.py > settings.py`
