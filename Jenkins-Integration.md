@@ -1,10 +1,10 @@
-### This page illustrates how to setup Python project under Jenkins and configure both Pylint analyzer and xUnit test result reader
+#### This page illustrates how to setup `launch.py` project under Jenkins and configure both Pylint analyzer and xUnit test result reader
 
-## Jenkins environment assumptions:  
-a. sudo apt-get install python-dev python-setuptools  
-b. log folder for the log files exist (for instance /mnt/log/synergy-data)  
+### Jenkins environment assumptions:  
+a. `sudo apt-get install python-dev python-setuptools`  
+b. log folder for the log files exist (for instance: `mkdir -p /mnt/log/launchpy`)  
 
-## xUnit Integration
+### xUnit Integration
 
 - Install XUnit plugin into Jenkins:  
 https://wiki.jenkins-ci.org/display/JENKINS/xUnit+Plugin  
@@ -21,7 +21,7 @@ https://wiki.jenkins-ci.org/display/JENKINS/xUnit+Plugin
     **/xunit_results/*.xml  
 
 
-## Pylint integration 
+### Pylint integration 
 
 - Install Violations plugin into Jenkins:  
 https://wiki.jenkins-ci.org/display/JENKINS/Violations  
@@ -31,5 +31,5 @@ https://wiki.jenkins-ci.org/display/JENKINS/Violations
     python launch.py test -p -o ./violations.log
 
 - **Add post-build action** -> **Report Violations**  
-a. put \*\*/violations.log against **pylint**  
-b. put \*\*/ against **Source Path Pattern**  
+a. put `**/violations.log` against **pylint**  
+b. put `**/` against **Source Path Pattern**  
