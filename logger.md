@@ -7,7 +7,7 @@ A logger is automatically initialized for every process. By default it is rotati
     `self.logger = ProcessContext.get_logger(your_application_name)`
 
 * Review settings.py for the location of the log:  
-    `log_directory='/tmp/log/synergy-data/'`
+    `log_directory='/tmp/log/launchpy/'`
 
 * By default log filename will be **`token.log`**  
 
